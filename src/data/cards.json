@@ -1,0 +1,141 @@
+[
+  {
+    "id": "fra",
+    "nameEnglish": "France",
+    "capital": "Paris",
+    "flagImageUrl": "https://flagcdn.com/w320/fr.png",
+    "type": "sovereign",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "id": "deu",
+    "nameEnglish": "Germany",
+    "capital": "Berlin",
+    "flagImageUrl": "https://flagcdn.com/w320/de.png",
+    "type": "sovereign",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "id": "jpn",
+    "nameEnglish": "Japan",
+    "capital": "Tokyo",
+    "flagImageUrl": "https://flagcdn.com/w320/jp.png",
+    "type": "sovereign",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "id": "bra",
+    "nameEnglish": "Brazil",
+    "capital": "Brasília",
+    "flagImageUrl": "https://flagcdn.com/w320/br.png",
+    "type": "sovereign",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "id": "ken",
+    "nameEnglish": "Kenya",
+    "capital": "Nairobi",
+    "flagImageUrl": "https://flagcdn.com/w320/ke.png",
+    "type": "sovereign",
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  {
+    "id": "aus",
+    "nameEnglish": "Australia",
+    "capital": "Canberra",
+    "flagImageUrl": "https://flagcdn.com/w320/au.png",
+    "type": "sovereign",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "id": "can",
+    "nameEnglish": "Canada",
+    "capital": "Ottawa",
+    "flagImageUrl": "https://flagcdn.com/w320/ca.png",
+    "type": "sovereign",
+    "region": "Americas",
+    "subregion": "North America"
+  },
+  {
+    "id": "pri",
+    "nameEnglish": "Puerto Rico",
+    "capital": "San Juan",
+    "flagImageUrl": "https://flagcdn.com/w320/pr.png",
+    "type": "territory",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "aliases": ["Commonwealth of Puerto Rico"]
+  },
+  {
+    "id": "guf",
+    "nameEnglish": "French Guiana",
+    "capital": "Cayenne",
+    "flagImageUrl": "https://flagcdn.com/w320/gf.png",
+    "type": "territory",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "id": "gib",
+    "nameEnglish": "Gibraltar",
+    "capital": "Gibraltar",
+    "flagImageUrl": "https://flagcdn.com/w320/gi.png",
+    "type": "territory",
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  {
+    "id": "sah",
+    "nameEnglish": "Western Sahara",
+    "capital": null,
+    "flagImageUrl": "https://flagcdn.com/w320/eh.png",
+    "type": "disputed",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "aliases": ["Sahrawi Arab Democratic Republic"]
+  },
+  {
+    "id": "pse",
+    "nameEnglish": "Palestine",
+    "capital": null,
+    "flagImageUrl": "https://flagcdn.com/w320/ps.png",
+    "type": "disputed",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "aliases": ["State of Palestine"]
+  },
+  {
+    "id": "twn",
+    "nameEnglish": "Taiwan",
+    "capital": "Taipei",
+    "flagImageUrl": "https://flagcdn.com/w320/tw.png",
+    "type": "disputed",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "aliases": ["Republic of China"]
+  },
+  {
+    "id": "nzl",
+    "nameEnglish": "New Zealand",
+    "capital": "Wellington",
+    "flagImageUrl": "https://flagcdn.com/w320/nz.png",
+    "type": "sovereign",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "id": "mex",
+    "nameEnglish": "Mexico",
+    "capital": "Mexico City",
+    "flagImageUrl": "https://flagcdn.com/w320/mx.png",
+    "type": "sovereign",
+    "region": "Americas",
+    "subregion": "North America"
+  }
+]
